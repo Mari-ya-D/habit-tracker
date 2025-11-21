@@ -1,0 +1,47 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.app-header {
+  margin-bottom: 16px;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+.habit-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.habit-form input {
+  flex: 1;
+  padding: 8px;
+}
+
+.habit-form button {
+  padding: 8px 12px;
+}
+
+.stats-panel {
+  display: flex;
+  gap: 16px;
+  padding: 8px 0;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.habit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-text {
+  color: #777;
+  font-size: 14px;
+}
